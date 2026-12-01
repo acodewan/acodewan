@@ -15,6 +15,13 @@ For readers choosing their next book: browse public catalogue by genre, sort by 
 
 For the moment after you finish a book and before you start the next one. Instead of jumping between store pages, bestseller lists and notes to yourself, you scroll one cover-first list of real catalogue records and keep the ones that interest you.
 
+* Every result comes from Open Library, the Internet Archive's public catalogue. You see the cover, the rating, the year and the genre at a glance, and you keep scrolling - more results load as you go.
+* Choose from 18 subjects, from Science Fiction and Mystery & Detective to Programming, History and Poetry, then sort by newest or oldest publication year. Search looks at titles and subtitles and ignores capitals and accents.
+* Tap the bookmark icon on any book and it is saved to your Bookmarks tab, with its own search and subject filter. Your list stays on your device and works without a connection, so it is there on the train, on a plane, or in a bookshop with bad signal.
+* Each book opens to a detail view with author, rating and number of ratings, first publication year, median page count, reader count, the opening sentence, subjects, publishers and ISBNs. If a copy is held by the Internet Archive, a separate sheet links you to it so you can read or borrow it in your browser.
+* About your data Shelf has no account system and no analytics or advertising SDKs. Your bookmarks are stored locally on your device and are not uploaded anywhere. To show books, the app sends your search terms, chosen subject and sort order to public API. Cover images are requested from public cover service. Removing the app removes your bookmarks.
+* Good to know Book data, ratings and cover images are provided by public API. Read and borrow links open archive.org in your browser, where the Internet Archive's own terms apply.
+
 ##
 
 ### Sea-surface temperature heatmap
