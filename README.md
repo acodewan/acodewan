@@ -13,6 +13,8 @@ For readers choosing their next book: browse public catalogue by genre, sort by 
 
 For the moment after you finish a book and before you start the next one. Instead of jumping between store pages, bestseller lists and notes to yourself, you scroll one cover-first list of real catalogue records and keep the ones that interest you.
 
+<img width="1512" height="949" alt="library_and_bookmarks" src="https://github.com/user-attachments/assets/ef8751bc-3d2c-4efd-aca5-5968ab514dcd" />
+
 ##
 
 ### Sea-surface temperature heatmap
@@ -30,6 +32,8 @@ For people exploring coastal areas who want a clear, place-based view of recent 
 **Data and privacy:** • Sea Temperatures does not require an account. • To show results, the app sends search queries to Apple MapKit and geographic coordinates for the selected area to the marine API.
 
 **Compatibility:** • Available for iPhone and iPad. • Requires iOS/iPadOS 16.0 or later.
+
+<img width="1512" height="949" alt="sea_surface_temperature" src="https://github.com/user-attachments/assets/09c436be-279e-4b0c-838b-8b1b5395fdf0" />
 
 ##
 
