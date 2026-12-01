@@ -5,6 +5,24 @@ iOS engineer focused on native app and framework architecture. Passionate about 
 
 ## Portfolio
 
+### Sea-surface temperature heatmap
+
+Sea temperature map app for viewing recent hourly sea-surface temperatures across a selected place. The app helps you explore sea-surface conditions by location. Search for a large place such as a sea, gulf, island, beach, or marina, then view a hexagonal heatmap showing recent hourly sea-surface temperatures for that area. The app uses marine data and Apple MapKit search to help you inspect recent sea-surface conditions across a selected region on iPhone or iPad.
+
+For people exploring coastal areas who want a clear, place-based view of recent sea-surface temperatures. Results are shown as a hexagonal grid with temperature values in cells. Land or unavailable values are displayed differently from water-temperature cells.
+
+**Explore by place:** • Search for a geographic area using the built-in search sheet. • Choose from matching places with an extent of 20 km or more. • Open the search at launch or tap the search button to select a new place.
+
+**See temperatures clearly:** • View sea-surface temperatures on a hexagonal heatmap grid. • Read temperature values in each cell, with land and unavailable values shown separately. • Check the selected place name and current time in the header.
+
+**Move through recent hourly data:** • Use the time slider to inspect available hourly time points. • Play or pause the timeline to animate recent temperature changes. • The app requests recent hourly sea-surface temperature marine data.
+
+**Data and privacy:** • Sea Temperatures does not require an account. • To show results, the app sends search queries to Apple MapKit and geographic coordinates for the selected area to the marine API.
+
+**Compatibility:** • Available for iPhone and iPad. • Requires iOS/iPadOS 16.0 or later.
+
+##
+
 ### Photo keyboard for iPhone and iPad
 
 Photo Keyboard is a custom keyboard for iPhone and iPad that puts your photo library one tap away. Instead of leaving a conversation to find a picture and share it, you open the keyboard, tap the photo you want, and paste it into the message, email, or note you are already writing. There is no account and no server: photos are read from your library on the device, copied to the clipboard, and left there for you to paste. It is a simple utility for people who send photos often and want to stay in the flow of writing.
