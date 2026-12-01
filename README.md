@@ -5,6 +5,16 @@ iOS engineer focused on native app and framework architecture. Passionate about 
 
 ## Portfolio
 
+### Library and bookmarks
+
+Book discovery app built on public catalogue. You get a scrollable wall of covers you can search, narrow by subject and order by publication year, then open any title to see its rating, page count, opening line and edition details. When something catches your eye, one tap adds it to a Bookmarks that lives on your device. There is no account, no checkout and no clutter - just browsing and a place to keep what you found. If a title is available to read or borrow on the Internet Archive, the app links you straight to it.
+
+For readers choosing their next book: browse public catalogue by genre, sort by year and bookmark titles to read later.
+
+For the moment after you finish a book and before you start the next one. Instead of jumping between store pages, bestseller lists and notes to yourself, you scroll one cover-first list of real catalogue records and keep the ones that interest you.
+
+##
+
 ### Sea-surface temperature heatmap
 
 Sea temperature map app for viewing recent hourly sea-surface temperatures across a selected place. The app helps you explore sea-surface conditions by location. Search for a large place such as a sea, gulf, island, beach, or marina, then view a hexagonal heatmap showing recent hourly sea-surface temperatures for that area. The app uses marine data and Apple MapKit search to help you inspect recent sea-surface conditions across a selected region on iPhone or iPad.
